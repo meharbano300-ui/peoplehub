@@ -41,6 +41,13 @@
 | :---: | :---: |
 | <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=800&q=80" alt="Posts Preview" width="400" /> | <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80" alt="Tasks Preview" width="400" /> |
 
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:1E293B,100:c9a45c&height=120&section=footer&text=Made%20with%20React%2018%20and%20Vite&fontSize=20&fontColor=ffffff&fontAlignY=65" alt="PeopleHub Footer" width="100%" />
+</div>
+
+
+
 ---
 
 ## 🚀 Getting Started
