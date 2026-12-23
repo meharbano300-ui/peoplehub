@@ -27,7 +27,7 @@
 
 ## 📖 About
 
-**PeopleHub** is a team workspace for finding colleagues, following what they publish, and keeping your own work organised. It is built with **React 18**, **Vite**, **React Router**, the **Context API**, and **lucide-react** icons. All team data comes from the public [JSONPlaceholder](https://jsonplaceholder.typicode.com) REST API.
+**PeopleHub** is a team workspace for finding colleagues, following what they publish, and keeping your own work organised. It is built with **React 18**, **Vite**, **React Router**, the **Context API**, and **lucide-react** icons. All team data comes from a public REST API.
 
 ---
 
