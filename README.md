@@ -58,7 +58,7 @@ npm test
 # Create production build in /dist
 npm run build
 
----
+```
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:1E293B,100:c9a45c&height=120&section=footer&text=Made%20with%20React%2018%20and%20Vite&fontSize=20&fontColor=ffffff&fontAlignY=65" alt="PeopleHub Footer" width="100%" />
